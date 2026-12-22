@@ -36,22 +36,22 @@ Total: **1,897** lines of code across **6** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,116 · **Forks**: 1,596 · **Open issues**: 130 · **Contributors**: 6
+- **Stars**: 7,122 · **Forks**: 1,599 · **Open issues**: 130 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 9 · **Open PRs**: 190 · **Closed issues**: 36 · **Open issues**: 94 · **Commits**: 27
+- **Releases**: 1 · **Merged PRs**: 9 · **Open PRs**: 192 · **Closed issues**: 36 · **Open issues**: 94 · **Commits**: 27
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 9 | 1 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 29 | 2 | 2 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 43 | 3 | 4 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 92 | 14 | 18 | 0 |
-| 360d | 2025-12-26 | 0 | 0 | 152 | 16 | 41 | 0 |
-| last720d | 2024-12-31 | 1 | 9 | 190 | 36 | 94 | 27 |
+| 30d | 2026-11-22 | 0 | 0 | 11 | 1 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 30 | 2 | 2 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 45 | 3 | 4 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 94 | 14 | 18 | 0 |
+| 360d | 2025-12-27 | 0 | 0 | 154 | 16 | 41 | 0 |
+| last720d | 2025-01-01 | 1 | 9 | 192 | 36 | 94 | 27 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for whatsapp-mcp lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:40:12Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:11:54Z._
